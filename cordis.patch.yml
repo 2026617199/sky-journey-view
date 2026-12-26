@@ -1,0 +1,3 @@
+- insert:
+    - id: sky-journey-view
+      name: '@local/sky-journey-view'

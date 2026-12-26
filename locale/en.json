@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sky · Starfield journal",
+    "description": "Adds a fan-made, Sky: Children of the Light-inspired view to each Session: an original cloud-sea and star-trail scene with journey statistics, prompt and reply previews for the last six turns, and progress for the current turn’s to-do list. It only reads existing Session projections, never sends messages or rewrites the conversation, and offers dusk, deep night, and dawn moods."
+  }
+}
